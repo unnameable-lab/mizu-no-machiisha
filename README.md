@@ -15,14 +15,14 @@
 
 ## 公開のしかた（GitHub Pages）
 
-1. 3つのファイルと `README.md` をリポジトリの直下に置く
+1. 組織 `unnameable-lab` に公開（Public）リポジトリ `mizu-no-machiisha` を作り、3つのファイルと `README.md` を直下に置く
 2. Settings → Pages → Branch を `main` / `(root)` にして保存
-3. 数分後に `https://<アカウント名>.github.io/<リポジトリ名>/` で表示される
+3. 数分後に `https://unnameable-lab.github.io/mizu-no-machiisha/` で表示される
 
 ## 公開前に直すところ
 
 - 相談窓口（`index.html` の `TODO` のコメント箇所）：電話番号・メールアドレスが仮のまま
-- `og:image` が `ogp.jpg` のまま。公開URLが決まったら `https://…/ogp.jpg` の形に書きかえる
+- リポジトリ名を変える場合は、`index.html` の先頭にある `og:image`・`og:url`・`canonical` の3か所のURLも書きかえる
 - センサーのメーカー名・価格を載せてよいか（先方に確認）
 - 観測所の数字、カルテの事例の出し方（地名は伏せている。県との共同実証の件は公開してよいか確認）
 - ハエの「28／100匹」は数え直していない。説明の言い回しも確認
