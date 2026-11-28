@@ -1207,9 +1207,9 @@ form();table();render();
   function tick(now){if(!playing)return;var dtm=Math.min(100,now-last);last=now;tc=Math.min(TMAX,tc+dtm/1000*SPD);seek(tc);slider.value=tc;draw();if(tc>=TMAX){playing=false;btn.textContent='もう一度'}else requestAnimationFrame(tick)}
   function play(){if(tc>=TMAX){reset();tc=0;slider.value=0}playing=true;btn.textContent='止める';last=performance.now();requestAnimationFrame(tick)}
   function toView(){var w=document.querySelector('#hinan .town');if(w)w.scrollIntoView({behavior:RM?'auto':'smooth',block:'start'})}
-  btn.addEventListener('click',function(){if(playing){playing=false;btn.textContent='再生'}else{toView();play()}});
+  btn.addEventListener('click',function(){if(playing){playing=false;btn.textContent='再生'}else play()});
   slider.addEventListener('input',function(){playing=false;btn.textContent='再生';tc=+slider.value;seek(tc);draw()});
-  function setMode(m){mode=m;document.getElementById('tEarly').setAttribute('aria-pressed',m==='early');document.getElementById('tLate').setAttribute('aria-pressed',m==='late');reset();tc=0;slider.value=0;draw();toView();if(!RM)play()}
+  function setMode(m){mode=m;document.getElementById('tEarly').setAttribute('aria-pressed',m==='early');document.getElementById('tLate').setAttribute('aria-pressed',m==='late');reset();tc=0;slider.value=0;draw();if(!RM)play()}
   function setSpd(v,slow){SPD=v;document.getElementById('tSlow').setAttribute('aria-pressed',slow);document.getElementById('tNorm').setAttribute('aria-pressed',!slow)}
   document.getElementById('tSlow').addEventListener('click',function(){setSpd(4,true)});document.getElementById('tNorm').addEventListener('click',function(){setSpd(9,false)});
   document.getElementById('tEarly').addEventListener('click',function(){setMode('early')});
