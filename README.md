@@ -10,6 +10,7 @@
 - `index.html`：ページ本体（絵はすべてこの中に入っている）
 - `fly_talk.mp4`：ハエの動画。これがないと動画が再生できない
 - `ogp.jpg`：SNSなどでリンクを貼ったときに出る絵
+- `kawanishi/index.html`：下層ページ「川西町 水と雪の年表」（暫定版）。トップページからはまだリンクしていない。URLは `https://unnameable-lab.github.io/mizu-no-machiisha/kawanishi/`
 
 3つとも同じ場所（リポジトリの直下）に置きます。防災ゲームと Samidare は、公開中の別ページを呼び出しているので追加のファイルはありません。
 
