@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>川西町 町の血圧計</title>
+<style>
+:root{--bg:#f3f5f7;--panel:#fff;--ink:#1b2a3a;--sub:#5b6b7a;--line:#d9dfe5;--water:#1a69a8;--water2:#8fbfe3;--town:#6b7a3a;--warn:#c2352c;--hwl:#8a3fa0;--gold:#c9a227}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif;line-height:1.75;font-size:16px}
+main{max-width:760px;margin:0 auto;padding:20px 14px 60px}
+h1{font-size:1.5rem;margin:8px 0 4px;line-height:1.35}
+h2{font-size:1.15rem;margin:34px 0 8px;line-height:1.4}
+p{margin:8px 0}
+.lead{color:var(--sub);font-size:.95rem}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:12px}
+svg{width:100%;height:auto;display:block}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+@media(max-width:560px){.two{grid-template-columns:1fr}}
+.col{border-radius:12px;padding:12px 14px;border:1px solid var(--line);background:var(--panel)}
+.col h3{margin:0 0 6px;font-size:1rem}
+.col ul{margin:0;padding-left:1.1em;font-size:.92rem}
+.col li{margin:4px 0}
+.sur{border-top:4px solid var(--sub)}
+.int{border-top:4px solid var(--water)}
+.note{font-size:.85rem;color:var(--sub);margin-top:10px}
+.big{font-size:2rem;font-weight:700;line-height:1.2}
+.state{border-radius:12px;padding:12px 14px;margin-top:12px;border-left:6px solid var(--town);background:#f4f6ee}
+.state.s1{border-color:var(--gold);background:#fbf6e3}
+.state.s2{border-color:var(--warn);background:#fbeceb}
+.state.s3{border-color:var(--hwl);background:#f5ecf8}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px}
+input[type=range]{flex:1;min-width:180px;accent-color:var(--water)}
+input[type=number]{width:6.2em;font-size:1.15rem;padding:6px 8px;border:1px solid var(--line);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:.92rem;margin-top:10px}
+td,th{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+tr.hit td{color:var(--warn);font-weight:700}
+a{color:var(--water)}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.btns button{font:inherit;font-size:.85rem;padding:5px 10px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink)}
+</style>
+</head>
+<body>
+<main>
+<p style="font-size:.85rem;margin:0"><a href="../">← 川西町 水と雪の年表へ</a>　／　<a href="../../">水の町医者</a></p>
+<h1>川西町 町の血圧計</h1>
+<p class="lead">最上川が高くなると、町の中の川と水路は出口をふさがれる。その「あと何m」を、ひとつの数字で見るための試作。上は考え方の図、下が計器。</p>
+
+<h2>構図：外科は国と県、内科は町</h2>
+<div class="panel">
+<svg viewBox="0 0 400 250" role="img" aria-label="最上川が高くなり、水門が閉まり、町の中に降った雨がたまる様子の断面図">
+  <rect x="0" y="0" width="400" height="250" fill="#fff"/>
+  <!-- rain -->
+  <g stroke="#8fbfe3" stroke-width="1.5">
+    <path d="M215,14 l-5,14 M240,10 l-5,14 M265,16 l-5,14 M290,10 l-5,14 M315,16 l-5,14 M340,10 l-5,14 M365,16 l-5,14"/>
+  </g>
+  <text x="290" y="46" font-size="11" fill="#1a69a8" text-anchor="middle">町の中と西の山に降る雨</text>
+  <!-- ground -->
+  <path d="M0,205 L20,205 L46,150 L64,150 L84,170 L150,170 L175,160 L215,160 L240,176 L400,170 L400,250 L0,250 Z" fill="#d9ceb4"/>
+  <!-- river water -->
+  <path d="M0,205 L20,205 L46,150 L46,128 L0,128 Z" fill="#1a69a8" opacity=".85"/>
+  <text x="6" y="120" font-size="11" fill="#1a69a8" font-weight="700">最上川</text>
+  <path d="M10,190 v-50" stroke="#fff" stroke-width="1.5" marker-end="url(#a)"/>
+  <!-- levee & gate -->
+  <path d="M46,150 L52,120 L60,120 L66,150 Z" fill="#7b6a4a"/>
+  <rect x="62" y="150" width="24" height="20" fill="#5b6b7a"/>
+  <path d="M68,152 L80,168 M80,152 L68,168" stroke="#fff" stroke-width="2"/>
+  <text x="74" y="110" font-size="11" fill="#1b2a3a" text-anchor="middle">堤防</text>
+  <text x="74" y="186" font-size="10.5" fill="#1b2a3a" text-anchor="middle">水門</text>
+  <text x="74" y="198" font-size="10.5" fill="#c2352c" text-anchor="middle" font-weight="700">閉まる</text>
+  <!-- pooled water -->
+  <path d="M84,170 L150,170 L160,166 L84,166 Z" fill="#8fbfe3"/>
+  <path d="M232,171 L240,176 L400,170 L400,166 L232,166 Z" fill="#8fbfe3"/>
+  <!-- houses on natural levee -->
+  <g fill="#6b7a3a">
+    <path d="M180,160 v-11 l8,-7 l8,7 v11 Z"/><path d="M200,160 v-9 l7,-6 l7,6 v9 Z"/>
+  </g>
+  <text x="222" y="204" font-size="10.5" fill="#4f5c26" text-anchor="middle" font-weight="700">集落（少し高い所）</text>
+  <text x="318" y="160" font-size="10.5" fill="#1a69a8" text-anchor="middle">出られない水がたまる</text>
+  <!-- tributary arrow -->
+  <path d="M150,180 H96" stroke="#1a69a8" stroke-width="2" marker-end="url(#b)"/>
+  <text x="124" y="194" font-size="10.5" fill="#1a69a8" text-anchor="middle">犬川・水路</text>
+  <!-- level line -->
+  <path d="M0,128 H400" stroke="#c2352c" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="396" y="123" font-size="10.5" fill="#c2352c" text-anchor="end">川の水面（2022年は集落の地面より3.5〜4.3m上）</text>
+  <!-- bottom labels -->
+  <rect x="0" y="214" width="110" height="36" fill="#5b6b7a"/>
+  <text x="55" y="230" font-size="11" fill="#fff" text-anchor="middle" font-weight="700">外科：国・県</text>
+  <text x="55" y="244" font-size="9.5" fill="#fff" text-anchor="middle">川そのものを直す</text>
+  <rect x="114" y="214" width="286" height="36" fill="#1a69a8"/>
+  <text x="257" y="230" font-size="11" fill="#fff" text-anchor="middle" font-weight="700">内科：町・町医者</text>
+  <text x="257" y="244" font-size="9.5" fill="#fff" text-anchor="middle">兆しを測り、たまる水と付き合う</text>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#fff"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#1a69a8"/></marker>
+  </defs>
+</svg>
+<div class="two">
+  <div class="col sur"><h3>外科（国・県の持ち場）</h3><ul>
+    <li>堤防、川底を掘る工事、水門、排水機場</li>
+    <li>効き目は大きいが、町には決められない</li>
+    <li>2022年の最上川は、計画の高さを9時間超えた</li></ul></div>
+  <div class="col int"><h3>内科（町と町医者の持ち場）</h3><ul>
+    <li><b>カルテ</b>：1790年からの年表（既往歴）</li>
+    <li><b>検査値</b>：町の中の雨と、小さな川の水位。いまはほぼ無い</li>
+    <li><b>バイタル</b>：「出口がふさがるまで、あと何m」</li>
+    <li><b>投薬</b>：ポンプ、土のう、水門の操作。効くかは時刻しだい</li>
+    <li><b>生活指導</b>：東大塚は「いつ逃げるか」、小松は「自分も患者だと知る」</li></ul></div>
+</div>
+<p class="note">見立て：この町が穏やかに見えるのは、あきらめではなく折り合い。集落は数百年前から少し高い所にあり、毎年戦う相手は雪。水は55年に一度の発作で、町にできるのは手術ではなく、測って備えること。</p>
+</div>
+
+<h2>計器：下田の水位から、あと何mかを読む</h2>
+<div class="panel">
+  <p style="margin-top:0">国の観測所「下田」（最上川、誕生川の合流点のそば）のいまの水位を入れる。数字は<a href="https://www.river.go.jp/" target="_blank" rel="noopener">川の防災情報</a>で「下田」を探すと出ている。</p>
+  <div class="row">
+    <label for="num"><b>下田の水位</b></label>
+    <input id="num" type="number" min="9" max="20" step="0.01" value="10.40"> m
+  </div>
+  <div class="row"><input id="rng" type="range" min="10" max="19.5" step="0.01" value="10.40" aria-label="下田の水位"></div>
+  <div class="btns">
+    <button data-v="10.40">ふだん</button><button data-v="14.12">2022年8月3日 18時</button><button data-v="15.92">同 21時</button><button data-v="18.73">同 ピーク</button>
+  </div>
+  <div id="state" class="state"></div>
+  <svg id="g" viewBox="0 0 400 300" role="img" aria-label="下田の水位と、集落の地面・計画高水位・過去の最高水位の高さ比べ"></svg>
+  <table id="tb"><tr><th>どこの高さか</th><th class="n">水位に直すと</th><th class="n">いまとの差</th></tr></table>
+  <p class="note">自動では更新されない。国の水位データは外のページから直接は読めないため、数字は手で入れる形にした。<br>
+  集落の地面は国土地理院の5mメッシュ標高（各地区の点から半径150mの中央値）で、田や道も含む。家の床の高さではない。川の水面は場所によって少し違うので、差は目安。<br>
+  「あと何時間」は、2022年8月3日と同じ速さで上がった場合の時間。雨の降り方が違えば変わる。避難の判断は、町と気象庁の情報で。</p>
+</div>
+</main>
+<script>
+const Z=192.219;
+const L=[
+ {n:'門の目の地面',e:206.67,k:'v'},{n:'町田の地面',e:206.72,k:'v'},{n:'東大塚の地面',e:207.39,k:'v'},{n:'下田の地面',e:207.49,k:'v'},
+ {n:'観測所の地面',e:208.0,k:'g'},{n:'計画高水位',e:Z+17.906,k:'h'},
+ {n:'1967年 羽越水害の最高',e:Z+17.15,k:'p'},{n:'2020年7月の最高',e:Z+17.63,k:'p'},{n:'2019年 台風19号の最高',e:Z+18.61,k:'p'},{n:'2022年8月の最高',e:Z+18.73,k:'p'}];
+// 2022/8/3 09:00 から1時間ごと（下田の水位 m）
+const R=[10.44,10.51,10.65,10.81,11.04,11.59,12.32,13.04,13.65,14.12,14.67,15.27,15.92,16.66,17.42,17.99,18.40,18.68,18.73];
+function tAt(h){ if(h<=R[0])return 0; for(let i=1;i<R.length;i++){ if(h<=R[i]) return i-1+(h-R[i-1])/(R[i]-R[i-1]); } return null; }
+const num=document.getElementById('num'),rng=document.getElementById('rng'),st=document.getElementById('state'),g=document.getElementById('g'),tb=document.getElementById('tb');
+const first=L[0].e-Z, gnd=208.0-Z, hwl=17.906;
+function f(x){return (x>=0?'+':'−')+Math.abs(x).toFixed(2)}
+function draw(h){
+  const e=Z+h;
+  // state
+  let c='',msg='';
+  const d=first-h;
+  if(h<first){
+    const t0=tAt(h),t1=tAt(first); let tm='';
+    if(t0!==null&&h>=R[0]){ const hrs=t1-t0; tm=`2022年と同じ速さで上がるなら、<b>約${hrs<1?'1時間以内':Math.round(hrs)+'時間'}</b>で届く。`; }
+    c=d<1.5?'s1':''; msg=`<div>いちばん低い集落（門の目）の地面まで</div><div class="big">あと ${d.toFixed(2)} m</div><div>${tm||'ふだんの水位に近い。'}</div>`;
+  }else if(h<hwl){
+    c='s2'; msg=`<div>川の水面が、集落の地面より高い</div><div class="big">${(h-first).toFixed(2)} m 上</div><div>町の中の川と水路は、最上川へ自然には出られない。水門を閉めれば、あとはポンプで汲み出すしかない状態。</div>`;
+  }else{
+    c='s3'; msg=`<div>計画高水位を超えている</div><div class="big">${(h-hwl).toFixed(2)} m 超</div><div>1953年からの記録で、ここまで上がったのは2019年と2022年の2回だけ。</div>`;
+  }
+  st.className='state '+c; st.innerHTML=msg;
+  // gauge
+  const y0=201.5,y1=212,T=14,B=286; const Y=v=>B-(v-y0)/(y1-y0)*(B-T);
+  let s=`<rect x="0" y="0" width="400" height="300" fill="#fff"/><rect x="40" y="${T}" width="70" height="${B-T}" fill="#eef2f5" stroke="#d9dfe5"/>`;
+  s+=`<rect x="40" y="${Y(Math.min(e,y1)).toFixed(1)}" width="70" height="${(B-Y(Math.min(e,y1))).toFixed(1)}" fill="#1a69a8" opacity=".85"/>`;
+  for(let v=202;v<=212;v+=2) s+=`<text x="34" y="${Y(v)+4}" font-size="10" fill="#5b6b7a" text-anchor="end">${v}</text><path d="M36,${Y(v)} h4" stroke="#5b6b7a"/>`;
+  s+=`<text x="4" y="10" font-size="9.5" fill="#5b6b7a">標高 m</text>`;
+  const col={v:'#6b7a3a',g:'#6b7a3a',h:'#8a3fa0',p:'#c2352c'};
+  // band for villages
+  s+=`<rect x="110" y="${Y(207.49).toFixed(1)}" width="280" height="${(Y(206.67)-Y(207.49)).toFixed(1)}" fill="#6b7a3a" opacity=".18"/>`;
+  s+=`<text x="118" y="${(Y(206.67)+13).toFixed(1)}" font-size="10.5" fill="#6b7a3a" font-weight="700">集落の地面 206.7〜207.5m（門の目・町田・東大塚・下田）</text>`;
+  const lab=[{n:'観測所の地面 208.0',e:208.0,k:'g',dy:-4},{n:'1967年 209.37',e:Z+17.15,k:'p',dy:11},{n:'2020年 209.85',e:Z+17.63,k:'p',dy:11,x:250},{n:'計画高水位 210.13',e:Z+17.906,k:'h',dy:-4,x:250},{n:'',e:Z+18.61,k:'p',dy:0},{n:'2022年 210.95 ／ 2019年 210.83',e:Z+18.73,k:'p',dy:-4}];
+  for(const a of lab){ s+=`<path d="M110,${Y(a.e).toFixed(1)} H390" stroke="${col[a.k]}" stroke-width="1" stroke-dasharray="${a.k=='p'?'2 3':'5 4'}"/><text x="${a.x||118}" y="${(Y(a.e)+a.dy).toFixed(1)}" font-size="10.5" fill="${col[a.k]}">${a.n}</text>`; }
+  s+=`<path d="M40,${Y(Math.min(e,y1)).toFixed(1)} H110" stroke="#fff" stroke-width="2"/><text x="75" y="${(Y(Math.min(e,y1))-5).toFixed(1)}" font-size="11" fill="#1a69a8" text-anchor="middle" font-weight="700">${e.toFixed(2)}</text>`;
+  g.innerHTML=s;
+  // table
+  let r='<tr><th>どこの高さか</th><th class="n">水位に直すと</th><th class="n">いまとの差</th></tr>';
+  for(const a of L){ const w=a.e-Z, df=w-h; r+=`<tr class="${df<=0?'hit':''}"><td>${a.n}</td><td class="n">${w.toFixed(2)} m</td><td class="n">${df<=0?'超えた '+Math.abs(df).toFixed(2):'あと '+df.toFixed(2)} m</td></tr>`; }
+  tb.innerHTML=r;
+}
+function set(v){ v=Math.max(9,Math.min(20,parseFloat(v)||10.4)); num.value=v.toFixed(2); rng.value=v; draw(v); }
+num.addEventListener('change',e=>set(e.target.value)); rng.addEventListener('input',e=>{num.value=parseFloat(e.target.value).toFixed(2);draw(parseFloat(e.target.value));});
+document.querySelectorAll('.btns button').forEach(b=>b.addEventListener('click',()=>set(b.dataset.v)));
+set(10.40);
+</script>
+</body>
+</html>
